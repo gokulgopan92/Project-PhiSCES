@@ -1,0 +1,15 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Project logs and temp files
+*.log
+tmp/
+temp/
+
+# IDE files
+.idea/
+.vscode/
+
+# Google Apps Script Clasp config (if used)
+.clasp.json
